@@ -1,3 +1,10 @@
+## TODO
+
+- ReqeustHandlerいらないのでは (NinjaConnectionだけにして，commandからの振り分けはserverにやらせる
+- 例外を使うコードの変更
+- message struct に std::vector<byte_t> のコピーを使うことで，sendChunkやgetSize()を消してすっきりさせる
+
+
 ## Agiri コーディング規約
 
 - https://cybozu.atlassian.net/wiki/pages/viewpage.action?pageId=8159240 基本はここ
