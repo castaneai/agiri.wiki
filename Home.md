@@ -3,7 +3,8 @@
 - ReqeustHandlerいらないのでは (NinjaConnectionだけにして，commandからの振り分けはserverにやらせる
 - 例外を使うコードに変更
 - message struct に std::vector<byte_t> のコピーを使うことで，sendChunkやgetSize()を消してすっきりさせる
-
+- agiri/ -> src/ に名前変更
+- src/以下をディレクトリ分ける, net/ 配下に server関連，ninja connection関連を置く
 
 ## Agiri コーディング規約
 
