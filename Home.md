@@ -2,6 +2,10 @@
 
 - https://cybozu.atlassian.net/wiki/pages/viewpage.action?pageId=8159240 基本はここ
 
+## 命名規則
+
+- `fooBarBaz` 方式．WinAPIと合わせるため． STLはsnake_caseだが気にしない．
+
 ## 型
 
 - バイト型には byte_t を使う
