@@ -3,6 +3,8 @@
 - ReqeustHandlerいらないのでは (NinjaConnectionだけにして，commandからの振り分けはserverにやらせる
 - 例外を使うコードに変更
 - message struct に std::vector<byte_t> のコピーを使うことで，sendChunkやgetSize()を消してすっきりさせる
+- string_tを使わない。基本バイト配列の std::string をつかう
+- 単体テスト、C#である必要はないのでは。pythonあたりにしたら。
 - agiri/ -> src/ に名前変更
 - src/以下をディレクトリ分ける, net/ 配下に server関連，ninja connection関連を置く
 
